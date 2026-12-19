@@ -1,0 +1,12 @@
+description: "A Go library and command for Sonos speakers on the LAN, over their UPnP services: rooms and groups, playback, volume, grouping, and all of it as it changes. No account, no cloud."
+topics:
+  - audio
+  - cli
+  - go
+  - golang
+  - home-automation
+  - local-control
+  - multiroom-audio
+  - smart-home
+  - sonos
+  - upnp
