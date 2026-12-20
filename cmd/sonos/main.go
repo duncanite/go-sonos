@@ -10,7 +10,7 @@ import (
 
 	"github.com/mycophonic/primordium/app"
 	"github.com/mycophonic/primordium/app/shutdown"
-	"github.com/mycophonic/primordium/network"
+	"go.farcloser.world/xhttp"
 
 	"github.com/duncanite/go-sonos/internal/cli"
 )
@@ -20,10 +20,11 @@ const requestTimeout = 10 * time.Second
 
 func main() {
 	app.Main(&app.Options{Name: "sonos"}, func(ctx context.Context) error {
+		// The speakers are spoken to in plain HTTP and nothing else.
 		// A speaker's redirect is not followed: it would send a request,
 		// its arguments with it, wherever the speaker points.
 		client := &http.Client{
-			Transport:     network.NewTransport(),
+			Transport:     xhttp.NewTransport(xhttp.Config{Cleartext: true}),
 			Timeout:       requestTimeout,
 			CheckRedirect: func(*http.Request, []*http.Request) error { return http.ErrUseLastResponse },
 		}
