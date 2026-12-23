@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	upnp "github.com/forkcloser/go-upnp"
+	upnp "go.farcloser.world/upnp"
 )
 
 // State is what a group's transport is doing, in the speakers' words.

@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/forkcloser/go-upnp/ssdp"
-	"github.com/forkcloser/go-upnp/ssdp/ssdptest"
+	"go.farcloser.world/upnp/ssdp"
+	"go.farcloser.world/upnp/ssdp/ssdptest"
 
 	"github.com/duncanite/go-sonos/internal/cli"
 	"github.com/duncanite/go-sonos/sonos/sonostest"

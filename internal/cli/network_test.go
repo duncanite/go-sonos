@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/forkcloser/go-upnp/ssdp/ssdptest"
+	"go.farcloser.world/upnp/ssdp/ssdptest"
 
 	"github.com/duncanite/go-sonos/internal/cli"
 	"github.com/duncanite/go-sonos/sonos/sonostest"

@@ -9,8 +9,8 @@ import (
 	"slices"
 	"text/tabwriter"
 
-	"github.com/forkcloser/go-upnp/ssdp"
 	"github.com/mycophonic/primordium/fault"
+	"go.farcloser.world/upnp/ssdp"
 
 	"github.com/duncanite/go-sonos/internal/terminal"
 	"github.com/duncanite/go-sonos/sonos"
