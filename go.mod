@@ -6,7 +6,7 @@ require (
 	github.com/alecthomas/kong v1.17.0
 	github.com/forkcloser/go-upnp v0.0.0-20261223065205-6adbf051a53e
 	github.com/mycophonic/primordium v0.15.2-0.20261223111944-2bba1b554386
-	go.farcloser.world/xhttp v0.0.0-20261223070533-e80043457bf7
+	go.farcloser.world/xhttp v0.1.0
 )
 
 require (
