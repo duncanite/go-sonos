@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/alecthomas/kong v1.17.0
-	github.com/forkcloser/go-upnp v0.0.0-20261221024812-8be417a7c6cd
+	github.com/forkcloser/go-upnp v0.0.0-20261223065205-6adbf051a53e
 	github.com/mycophonic/primordium v0.15.2-0.20261221174124-277af6ef230f
 	go.farcloser.world/xhttp v0.0.0-20261221080336-547789c1fdb5
 )
