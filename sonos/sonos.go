@@ -23,7 +23,7 @@ import (
 	"net/url"
 	"strings"
 
-	upnp "github.com/forkcloser/go-upnp"
+	upnp "go.farcloser.world/upnp"
 )
 
 // Port is the port a speaker serves its services on.

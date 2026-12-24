@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"sync"
 
-	upnp "github.com/forkcloser/go-upnp"
+	upnp "go.farcloser.world/upnp"
 )
 
 // Event is one thing a household says of itself, unasked: a Regrouped, a

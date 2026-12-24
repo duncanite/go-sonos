@@ -15,7 +15,7 @@ import (
 	"time"
 
 	"github.com/alecthomas/kong"
-	"github.com/forkcloser/go-upnp/ssdp"
+	"go.farcloser.world/upnp/ssdp"
 
 	"github.com/duncanite/go-sonos/internal/terminal"
 	"github.com/duncanite/go-sonos/sonos"

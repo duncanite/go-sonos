@@ -77,7 +77,7 @@ covers everything the others do.
   `Previous` for a group; `Volume`, `SetVolume`, `Muted`, `SetMute` for a room;
   `GroupVolume` and `SetGroupVolume`; `Join` and `Leave`; `Household`, its identity;
   `Watch`, everything above told as it changes. `Recognize` and `Find` say what a speaker
-  is on the network. Built on [go-upnp](https://github.com/forkcloser/go-upnp) for the
+  is on the network. Built on [go-upnp](https://github.com/duncanite/go-upnp) for the
   actions and the subscriptions, and on the standard library.
 - `sonos/sonostest`: a household for tests, one HTTP server per speaker, that refuses a
   request not shaped as the documentation gives it, and sends events.

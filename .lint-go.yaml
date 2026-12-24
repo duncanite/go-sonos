@@ -77,7 +77,7 @@ golangci:
             # process; xhttp, for its transport; the CLI framework.
             # Everything else stays the baseline's $gostd.
             allow:
-              - github.com/forkcloser/go-upnp
+              - go.farcloser.world/upnp
               - github.com/mycophonic/primordium
               - go.farcloser.world/xhttp
               - github.com/alecthomas/kong
